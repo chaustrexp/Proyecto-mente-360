@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>mente-360 - Bienestar Integral</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./script.js"></script>
+</head>
+
+<body>
+    <!-- Pantalla de Introducción -->
+    <div id="intro-screen" class="intro-screen">
+        <div class="intro-content">
+            <div class="intro-logo">
+                <h1 class="intro-title">
+                    <span class="intro-word intro-word-1">Mente</span>
+                    <span class="intro-number">360</span>
+                </h1>
+                <div class="intro-subtitle">Bienestar Integral</div>
+            </div>
+            <div class="intro-loader">
+                <div class="loader-circle"></div>
+            </div>
+            <div class="intro-hint">Haz clic para continuar</div>
+        </div>
+    </div>
+
+    <!-- Header y Navegación -->
+    <header>
+        <div class="nav-container">
+            <div class="logo" onclick="showPage('inicio')" style="cursor: pointer;">
+                <h1>Mente 360</h1>
+                <p>Tu bienestar emocional importa</p>
+            </div>
+            <nav id="nav-menu">
+                <ul>
+                    <li><a href="#" class="nav-link" data-page="inicio" onclick="showPage('inicio'); return false;">Inicio</a></li>
+                    <li><a href="#" class="nav-link" data-page="educacion" onclick="showPage('educacion'); return false;">¿Qué es?</a></li>
+                    <li><a href="#" class="nav-link" data-page="importancia" onclick="showPage('importancia'); return false;">Importancia</a></li>
+                    <li><a href="#" class="nav-link" data-page="senales" onclick="showPage('senales'); return false;">Señales</a></li>
+                    <li><a href="#" class="nav-link" data-page="cuidados" onclick="showPage('cuidados'); return false;">Autocuidado</a></li>
+                    <li><a href="#" class="nav-link" data-page="recursos" onclick="showPage('recursos'); return false;">Recursos</a></li>
+                    <li><a href="#" class="nav-link" data-page="emergencia" onclick="showPage('emergencia'); return false;">Emergencia</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle menu" id="menu-toggle-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Contenido Principal -->
+    <main>
+        <!-- Página de Inicio -->
+        <div id="inicio" class="page active">
+            <!-- Hero Section -->
+            <div class="hero-section">
+                <div class="hero-content">
+                    <div class="hero-badge">✨ Mente 360</div>
+                    <h1 class="hero-title">
+                        Bienvenido a Tu<br>
+                        <span class="hero-title-highlight">Espacio de Bienestar</span>
+                    </h1>
+                    <p class="hero-description">
+                        Una plataforma integral diseñada para acompañarte en el cuidado de tu salud mental. 
+                        Descubre herramientas, recursos y apoyo profesional para tu bienestar emocional.
+                    </p>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">6</div>
+                            <div class="stat-label">Recursos</div>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <div class="stat-number">24/7</div>
+                            <div class="stat-label">Disponible</div>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <div class="stat-number">100%</div>
+                            <div class="stat-label">Gratuito</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-circle hero-circle-1"></div>
+                    <div class="hero-circle hero-circle-2"></div>
+                    <div class="hero-circle hero-circle-3"></div>
+                </div>
+            </div>
+
+            <!-- Features Section -->
+            <div class="features-intro">
+                <h2 class="section-title-main">
+                    <span class="title-icon">🌱</span>
+                    Recursos Disponibles
+                </h2>
+                <p class="section-subtitle">Explora nuestros recursos especializados para tu bienestar mental</p>
+            </div>
+
+            <div class="card-container">
+                <div class="card" onclick="showPage('educacion')">
+                    <div class="card-icon">📚</div>
+                    <h3>¿Qué es la Salud Mental?</h3>
+                    <p>Descubre qué significa realmente la salud mental y por qué es fundamental para tu bienestar
+                        integral.</p>
+                    <span class="card-btn">Explorar →</span>
+                </div>
+
+                <div class="card" onclick="showPage('importancia')">
+                    <div class="card-icon">💚</div>
+                    <h3>Importancia del Cuidado Emocional</h3>
+                    <p>Conoce cómo el cuidado de tu salud mental impacta positivamente en todos los aspectos de tu vida.
+                    </p>
+                    <span class="card-btn">Explorar →</span>
+                </div>
+
+                <div class="card" onclick="showPage('senales')">
+                    <div class="card-icon">⚠️</div>
+                    <h3>Señales de Alerta</h3>
+                    <p>Aprende a identificar cuándo tú o alguien cercano podría necesitar apoyo profesional.</p>
+                    <span class="card-btn">Explorar →</span>
+                </div>
+
+                <div class="card" onclick="showPage('cuidados')">
+                    <div class="card-icon">🧘</div>
+                    <h3>Técnicas de Autocuidado</h3>
+                    <p>Encuentra herramientas prácticas para incorporar el autocuidado en tu rutina diaria.</p>
+                    <span class="card-btn">Explorar →</span>
+                </div>
+
+                <div class="card" onclick="showPage('recursos')">
+                    <div class="card-icon">🤝</div>
+                    <h3>Recursos de Apoyo</h3>
+                    <p>Accede a líneas de ayuda, profesionales y grupos de apoyo disponibles para ti.</p>
+                    <span class="card-btn">Explorar →</span>
+                </div>
+
+                <div class="card" onclick="showPage('emergencia')">
+                    <div class="card-icon">🚨</div>
+                    <h3>Ayuda Inmediata</h3>
+                    <p>Si estás en crisis, encuentra aquí recursos de emergencia y apoyo inmediato.</p>
+                    <span class="card-btn">Explorar →</span>
+                </div>
+            </div>
+
+            <!-- Quote Section -->
+            <div class="quote-section">
+                <div class="quote-content">
+                    <div class="quote-icon">💭</div>
+                    <blockquote class="quote-text">
+                        "Cuidar de tu mente no es un lujo, es una necesidad. Tu bienestar mental es tan importante como tu salud física."
+                    </blockquote>
+                    <div class="quote-author">— Mente 360</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Página: ¿Qué es la Salud Mental? -->
+        <div id="educacion" class="page">
+            <h2>¿Qué es la Salud Mental?</h2>
+
+            <section>
+                <p>La salud mental es un <strong>estado de bienestar</strong> en el que una persona puede afrontar el
+                    estrés normal de la vida, trabajar de manera productiva y contribuir a su comunidad.</p>
+
+                <p><strong>No es simplemente la ausencia de trastornos mentales</strong>, sino un estado positivo de
+                    funcionamiento emocional, psicológico y social.</p>
+
+                <p>Este bienestar mental influye en cómo pensamos, sentimos y actuamos. También ayuda a determinar cómo
+                    manejamos el estrés, nos relacionamos con otros y tomamos decisiones saludables.</p>
+
+                <p>La salud mental es importante en <strong>todas las etapas de la vida</strong>, desde la niñez y la
+                    adolescencia hasta la adultez y el envejecimiento.</p>
+            </section>
+
+            <section>
+                <h3>Mitos vs. Realidades</h3>
+
+                <div class="mito">
+                    <strong>Mito:</strong> "La salud mental no es tan importante como la física"
+                </div>
+                <div class="realidad">
+                    <strong>Realidad:</strong> La salud mental influye directamente en la salud física. El estrés
+                    crónico puede causar problemas cardíacos, digestivos e inmunológicos. Cuerpo y mente están
+                    interconectados.
+                </div>
+
+                <div class="mito">
+                    <strong>Mito:</strong> "Solo los adultos sufren problemas de salud mental"
+                </div>
+                <div class="realidad">
+                    <strong>Realidad:</strong> Niños, adolescentes y adultos pueden presentar dificultades emocionales.
+                    Los problemas de salud mental pueden aparecer a cualquier edad y requieren atención apropiada.
+                </div>
+
+                <div class="mito">
+                    <strong>Mito:</strong> "Buscar ayuda es signo de debilidad"
+                </div>
+                <div class="realidad">
+                    <strong>Realidad:</strong> Reconocer que necesitas apoyo y buscarlo activamente demuestra fortaleza
+                    y autoconocimiento. Es un acto valiente de autocuidado.
+                </div>
+            </section>
+
+            <button class="card-btn" onclick="showPage('inicio')">Volver al Inicio</button>
+        </div>
+
+        <!-- Página: Importancia del Cuidado Emocional -->
+        <div id="importancia" class="page">
+            <h2>Importancia del Cuidado Emocional</h2>
+
+            <section>
+                <h3>Bienestar Diario</h3>
+                <p>Una buena salud mental te ayuda a <strong>dormir mejor, concentrarte más y sentirte
+                        motivado</strong>. Mejora tu capacidad de enfrentar desafíos diarios con resiliencia y mantener
+                    una perspectiva equilibrada ante las dificultades.</p>
+            </section>
+
+            <section>
+                <h3>Relaciones Positivas</h3>
+                <p>Cuidar tus emociones mejora la forma en que te relacionas con familia, amigos y compañeros de
+                    trabajo. Facilita la <strong>comunicación efectiva, la empatía y la construcción de
+                        vínculos</strong> saludables y duraderos.</p>
+            </section>
+
+            <section>
+                <h3>Prevención</h3>
+                <p>Atender tu salud mental <strong>reduce el riesgo de depresión, ansiedad y otros trastornos</strong>.
+                    La prevención activa fortalece tu sistema inmunológico emocional y te prepara mejor para futuras
+                    adversidades.</p>
+            </section>
+
+            <section class="testimonio">
+                "Invertir en tu salud mental es la mejor decisión que puedes tomar para tu bienestar presente y futuro."
+            </section>
+
+            <button class="card-btn" onclick="showPage('inicio')">Volver al Inicio</button>
+        </div>
+
+        <!-- Página: Señales de Alerta -->
+        <div id="senales" class="page">
+            <h2>Señales de Alerta que Debes Conocer</h2>
+
+            <section>
+                <div class="nivel">
+                    <h3>Nivel Moderado</h3>
+                    <ul>
+                        <li>Dificultad para dormir o mantener el sueño</li>
+                        <li>Preocupación constante que interfiere con actividades</li>
+                        <li>Falta de energía sin causa física aparente</li>
+                        <li>Cambios en el apetito o patrones alimentarios</li>
+                        <li>Irritabilidad frecuente o cambios de humor</li>
+                    </ul>
+                </div>
+
+                <div class="nivel severo">
+                    <h3>Nivel Severo</h3>
+                    <ul>
+                        <li>Pensamientos de autolesión o suicidio</li>
+                        <li>Aislamiento extremo de familia y amigos</li>
+                        <li>Pérdida total de interés en actividades placenteras</li>
+                        <li>Dificultad extrema para realizar tareas básicas</li>
+                        <li>Uso excesivo de alcohol o sustancias</li>
+                    </ul>
+                    <p><strong>Si experimentas síntomas de nivel severo, es fundamental buscar ayuda profesional
+                            inmediatamente. No estás solo en esto.</strong></p>
+                </div>
+            </section>
+
+            <section>
+                <h3>¿Qué hacer si identificas estas señales?</h3>
+                <ul>
+                    <li><strong>En ti mismo:</strong> Reconocer que necesitas ayuda es el primer paso. Habla con alguien
+                        de confianza y considera buscar apoyo profesional.</li>
+                    <li><strong>En alguien más:</strong> Acércate con empatía, escucha sin juzgar y ofrece tu apoyo para
+                        buscar ayuda profesional si es necesario.</li>
+                </ul>
+            </section>
+
+            <button class="card-btn" onclick="showPage('inicio')">Volver al Inicio</button>
+        </div>
+
+        <!-- Página: Autocuidado -->
+        <div id="cuidados" class="page">
+            <h2>Cómo Cuidar tu Salud Mental</h2>
+
+            <section>
+                <h3>Ejercicio Regular</h3>
+                <p>El movimiento regular ayuda a liberar tensiones y mejorar tu ánimo. La actividad física produce
+                    endorfinas, reduce el cortisol y mejora la calidad del sueño. <strong>Incluso una caminata de 15
+                        minutos</strong> puede generar beneficios significativos para tu bienestar mental.</p>
+            </section>
+
+            <section>
+                <h3>Descanso Reparador</h3>
+                <p>Dormir bien regula tus emociones y recarga tu energía. Un sueño de calidad es fundamental para el
+                    procesamiento emocional, la consolidación de la memoria y la regulación del estado de ánimo.
+                    <strong>Establece rutinas de sueño consistentes</strong>.</p>
+            </section>
+
+            <section>
+                <h3>Comunicación Abierta</h3>
+                <p>Compartir lo que sientes te da alivio y fortalece los lazos sociales. Hablar con personas de
+                    confianza reduce la carga emocional, proporciona perspectivas diferentes y crea <strong>redes de
+                        apoyo esenciales</strong> para el bienestar mental.</p>
+            </section>
+
+            <section>
+                <h3>Técnicas de Autocuidado Diario</h3>
+
+                <h4>Prácticas Mindfulness</h4>
+                <ul>
+                    <li>Meditación de 5-10 minutos diarios</li>
+                    <li>Respiración profunda en momentos de estrés</li>
+                    <li>Observación consciente del momento presente</li>
+                    <li>Gratitud diaria: anota 3 cosas positivas</li>
+                </ul>
+
+                <h4>Establece Rutinas Saludables</h4>
+                <p>Crea estructura en tu día con horarios consistentes para comidas, ejercicio y descanso.</p>
+
+                <h4>Limita el Consumo de Noticias Negativas</h4>
+                <p>Mantente informado pero evita la sobreexposición a contenido que genere ansiedad.</p>
+
+                <h4>Cultiva Pasatiempos que Disfrutes</h4>
+                <p>Dedica tiempo regularmente a actividades que te generen placer y satisfacción personal.</p>
+            </section>
+
+            <section>
+                <h3>Construyendo Resiliencia Emocional</h3>
+
+                <h4>Define Metas Realistas</h4>
+                <p>Establece objetivos alcanzables que te motiven y te den sentido de propósito sin generar presión
+                    excesiva.</p>
+
+                <h4>Fortalece Conexiones</h4>
+                <p>Invierte tiempo y energía en relaciones significativas que te brinden apoyo mutuo y comprensión.</p>
+
+                <h4>Desarrolla Flexibilidad</h4>
+                <p>Aprende a adaptarte a los cambios y a ver los desafíos como oportunidades de crecimiento personal.
+                </p>
+
+                <h4>Practica Autocompasión</h4>
+                <p>Trata contigo mismo con la misma amabilidad que mostrarías a un buen amigo en dificultades.</p>
+            </section>
+
+            <button class="card-btn" onclick="showPage('inicio')">Volver al Inicio</button>
+        </div>
+
+        <!-- Página: Recursos -->
+        <div id="recursos" class="page">
+            <h2>Apoyo y Recursos Disponibles</h2>
+
+            <section>
+                <h3>Líneas de Apoyo Inmediato</h3>
+                <p>Si tienes pensamientos de hacerte daño o estás en crisis, busca ayuda inmediata llamando a la línea
+                    de atención <strong>123</strong> disponible las 24 horas del día.</p>
+            </section>
+
+            <section>
+                <h3>Recursos Profesionales</h3>
+                <p>Psicólogos, psiquiatras y trabajadores sociales especializados pueden proporcionarte herramientas
+                    específicas para tu situación particular.</p>
+            </section>
+
+            <section>
+                <h3>Grupos de Apoyo</h3>
+                <p>Conecta con personas que enfrentan desafíos similares en grupos presenciales o virtuales facilitados
+                    por profesionales.</p>
+            </section>
+
+            <section>
+                <h3>Recursos Descargables</h3>
+                <ul>
+                    <li><a href="#">Descargar tu rutina personalizada de bienestar mental</a> - Herramientas prácticas
+                        adaptadas a tu estilo de vida.</li>
+                    <li><a href="#">Guía de primeros auxilios psicológicos</a></li>
+                    <li><a href="#">Planificador semanal de autocuidado</a></li>
+                </ul>
+            </section>
+
+            <section>
+                <h3>Zona Interactiva</h3>
+                <p><em>Estas herramientas son solo para autoconocimiento. No sustituyen un diagnóstico profesional.</em>
+                </p>
+
+                <h4>¿Cómo te sientes hoy?</h4>
+                <div class="contenedor-emojis">
+                    <button class="btn-emoji" onclick="elegirEmocion('😊', event)" style="background:#6bbf70;" aria-label="Emoción feliz">😊</button>
+                    <button class="btn-emoji" onclick="elegirEmocion('😟', event)" style="background:#f9d77e;" aria-label="Emoción preocupada">😟</button>
+                    <button class="btn-emoji" onclick="elegirEmocion('😢', event)" style="background:#e63946;" aria-label="Emoción triste">😢</button>
+                    <button class="btn-emoji" onclick="elegirEmocion('😌', event)" style="background:#3a6ea5;" aria-label="Emoción tranquila">😌</button>
+                </div>
+                <p id="reflexion-emocion"><small>Selecciona un emoji para reflexionar: ¿qué necesitas hoy?</small></p>
+            </section>
+
+            <button class="card-btn" onclick="showPage('inicio')">Volver al Inicio</button>
+        </div>
+
+        <!-- Página: Emergencia -->
+        <div id="emergencia" class="page">
+            <section class="emergencia">
+                <h2>¡Necesitas Ayuda Ahora?</h2>
+                <p>Si tú o alguien que conoces está en crisis, no estás solo/a. Llama o escribe a estos servicios
+                    gratuitos y confidenciales:</p>
+
+                <div style="text-align: center; margin: 1.5rem 0;">
+                    <a href="tel:123"
+                        style="display: block; font-size: 1.5rem; margin: 0.5rem 0; color: var(--color-peligro); font-weight: bold;">📞
+                        106 (Línea de atención 24h - Colombia)</a>
+                    <a href="tel:018000513700" style="display: block; font-size: 1.2rem; margin: 0.5rem 0;">📞 018000
+                        513 700 (Línea Salud Mental MinSalud)</a>
+                </div>
+            </section>
+
+            <section>
+                <h3>¿Cómo acompañar a alguien en crisis?</h3>
+                <ul>
+                    <li><strong>Escucha sin juzgar:</strong> Permite que la persona exprese lo que siente sin
+                        interrupciones ni críticas.</li>
+                    <li><strong>No minimices sus sentimientos:</strong> Evita frases como "anímate" o "no es para
+                        tanto".</li>
+                    <li><strong>Ofrece apoyo práctico:</strong> Pregunta "¿Qué necesitas ahora? ¿Quieres que llame a
+                        alguien contigo?"</li>
+                    <li><strong>Mantén la calma:</strong> Tu serenidad puede ayudar a tranquilizar a la persona.</li>
+                    <li><strong>No prometas confidencialidad absoluta:</strong> Si hay riesgo de daño, busca ayuda
+                        profesional.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h3>Frases que pueden ayudar en momentos difíciles</h3>
+                <div class="testimonio">
+                    <p>"No estás solo/a en esto. Estoy aquí contigo."</p>
+                    <p>"Este sentimiento es temporal, no permanente."</p>
+                    <p>"Respira. Estás a salvo en este momento."</p>
+                    <p>"Es comprensible que te sientas así dada la situación."</p>
+                    <p>"Tu vida importa y mereces sentirte mejor."</p>
+                </div>
+            </section>
+
+            <section>
+                <h3>Tu Bienestar Importa: Próximos Pasos</h3>
+
+                <p>Cuidar tu salud mental es un proceso continuo, no un destino. Cada pequeño paso que das hacia tu
+                    bienestar es valioso e importante. No tienes que enfrentar los desafíos solo: hay personas, recursos
+                    y profesionales dispuestos a apoyarte.</p>
+
+                <h4>Acciones que puedes comenzar hoy:</h4>
+                <ul>
+                    <li><strong>Comienza hoy mismo:</strong> Elige una técnica de autocuidado y ponla en práctica
+                        durante una semana</li>
+                    <li><strong>Construye tu red de apoyo:</strong> Identifica a 2-3 personas de confianza con las que
+                        puedas hablar abiertamente</li>
+                    <li><strong>Busca ayuda profesional si la necesitas:</strong> No esperes a que los síntomas
+                        empeoren; la intervención temprana es más efectiva</li>
+                </ul>
+
+                <div class="testimonio">
+                    "Tu salud mental es una prioridad. Tu bienestar es esencial. Tu autocuidado no es egoísta. Eres
+                    importante."
+                </div>
+            </section>
+
+            <button class="card-btn" onclick="showPage('inicio')">Volver al Inicio</button>
+        </div>
+    </main>
+
+    <!-- Botones de accesibilidad -->
+    <div class="accesibilidad">
+        <button id="btn-lectura-facil" onclick="toggleLecturaFacil()">Lectura fácil</button>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>Esta página es informativa. No sustituye el consejo de un profesional de la salud mental.</p>
+        <p>© 2025 - Salud Mental | Cuida tu mente como cuidas tu cuerpo</p>
+    </footer>
+
+</body>
+
+</html>
